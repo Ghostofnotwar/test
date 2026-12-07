@@ -1,0 +1,12 @@
+{
+  "vaultName": "Мой Контур",
+  "backupOnStartup": true,
+  "backupIntervalMinutes": 60,
+  "maxBackups": 15,
+  "allowLinkPreviewFetch": true,
+  "autoFetchLinkOnPaste": false,
+  "updateWikiLinksOnRename": true,
+  "globalShortcut": "CommandOrControl+Shift+N",
+  "keepNoteHistory": true,
+  "maxRevisionsPerNote": 20
+}

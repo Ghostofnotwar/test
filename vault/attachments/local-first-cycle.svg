@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" fill="none">
+  <rect width="720" height="260" rx="16" fill="#F6F4EF" stroke="#DED9CE" stroke-width="1.5"/>
+  <text x="36" y="42" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#6B6D70" letter-spacing="0.06em">АРХИТЕКТУРА LOCAL-FIRST · КОНТУР</text>
+
+  <rect x="36" y="76" width="176" height="114" rx="12" fill="#FFFFFF" stroke="#2F6F5E" stroke-width="2"/>
+  <circle cx="62" cy="104" r="10" fill="#E5EFEA"/>
+  <text x="62" y="108" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#2F6F5E">1</text>
+  <text x="80" y="108" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1F2328">Markdown (.md)</text>
+  <text x="52" y="134" font-family="Inter, sans-serif" font-size="12" fill="#575A5E">Источник правды</text>
+  <text x="52" y="152" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#2F6F5E">YAML + [[ссылки]]</text>
+  <text x="52" y="172" font-family="Inter, sans-serif" font-size="11" fill="#818488">Открывается везде</text>
+
+  <path d="M216 133 H262" stroke="#2F6F5E" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="262,128 272,133 262,138" fill="#2F6F5E"/>
+
+  <rect x="272" y="76" width="176" height="114" rx="12" fill="#FFFFFF" stroke="#3B678C" stroke-width="1.5"/>
+  <circle cx="298" cy="104" r="10" fill="#E7EFF5"/>
+  <text x="298" y="108" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#3B678C">2</text>
+  <text x="316" y="108" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1F2328">SQLite + FTS5</text>
+  <text x="288" y="134" font-family="Inter, sans-serif" font-size="12" fill="#575A5E">Производный индекс</text>
+  <text x="288" y="152" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#3B678C">BM25 · теги · рёбра</text>
+  <text x="288" y="172" font-family="Inter, sans-serif" font-size="11" fill="#818488">Перестраивается за мс</text>
+
+  <path d="M452 133 H498" stroke="#3B678C" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="498,128 508,133 498,138" fill="#3B678C"/>
+
+  <rect x="508" y="76" width="176" height="114" rx="12" fill="#FFFFFF" stroke="#B85D43" stroke-width="1.5"/>
+  <circle cx="534" cy="104" r="10" fill="#F5E9E5"/>
+  <text x="534" y="108" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#B85D43">3</text>
+  <text x="552" y="108" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1F2328">Граф и поиск</text>
+  <text x="524" y="134" font-family="Inter, sans-serif" font-size="12" fill="#575A5E">Canvas + d3-force</text>
+  <text x="524" y="152" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#B85D43">Кластеры · 60 FPS</text>
+  <text x="524" y="172" font-family="Inter, sans-serif" font-size="11" fill="#818488">Обратные ссылки</text>
+
+  <rect x="36" y="210" width="648" height="28" rx="8" fill="#ECE8DF"/>
+  <text x="360" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#4D5054">Автоматические ZIP-бэкапы при запуске и по расписанию · 0 внешних серверов · 100% контроль владельца</text>
+</svg>
