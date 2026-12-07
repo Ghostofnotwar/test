@@ -1,0 +1,153 @@
+{
+  "name": "Избранное (демо-экспорт)",
+  "type": "saved_messages",
+  "id": 99402188,
+  "messages": [
+    {
+      "id": 5001,
+      "type": "service",
+      "date": "2026-11-01T09:00:00",
+      "date_unixtime": "1793523600",
+      "action": "pin_message",
+      "text": ""
+    },
+    {
+      "id": 5002,
+      "type": "message",
+      "date": "2026-11-03T10:15:22",
+      "date_unixtime": "1793700922",
+      "from": "Алексей",
+      "text": [
+        { "type": "bold", "text": "Идея личной цифровой библиотеки" },
+        "\n\nСобирать в одном месте все прочитанные статьи, выписки из книг и полезные ",
+        { "type": "code", "text": "ffmpeg" },
+        " / ",
+        { "type": "code", "text": "git" },
+        " команды. Главное условие — никаких закрытых облаков, только Markdown на диске.\n\n",
+        { "type": "hashtag", "text": "#библиотека" },
+        " ",
+        { "type": "hashtag", "text": "#pkm" },
+        " ",
+        { "type": "hashtag", "text": "#local_first" }
+      ]
+    },
+    {
+      "id": 5003,
+      "type": "message",
+      "date": "2026-11-03T10:28:10",
+      "date_unixtime": "1793701690",
+      "from": "Алексей",
+      "reply_to_message_id": 5002,
+      "text": [
+        "Дополнение к схеме библиотеки: добавить регулярный бэкап в ZIP и синхронизацию через ",
+        { "type": "text_link", "text": "Syncthing", "href": "https://syncthing.net/" },
+        " между ноутбуком и домашним мини-сервером.\n\n",
+        { "type": "hashtag", "text": "#бэкапы" },
+        " ",
+        { "type": "hashtag", "text": "#архив" }
+      ]
+    },
+    {
+      "id": 5004,
+      "type": "message",
+      "date": "2026-11-08T19:42:00",
+      "date_unixtime": "1794166920",
+      "from": "Алексей",
+      "text": [
+        "Полезные однострочники для Git — чтобы больше не гуглить\n",
+        {
+          "type": "pre",
+          "language": "bash",
+          "text": "git log --oneline --graph --decorate -n 15\ngit diff --stat main..HEAD\ngit stash push -m \"wip: graph zoom\""
+        },
+        "\n",
+        { "type": "hashtag", "text": "#шпаргалка" },
+        " ",
+        { "type": "hashtag", "text": "#git" }
+      ]
+    },
+    {
+      "id": 5005,
+      "type": "message",
+      "date": "2026-11-12T21:10:05",
+      "date_unixtime": "1794517805",
+      "from": "Алексей",
+      "forwarded_from": "Заметки о книгах",
+      "text": [
+        "Рекомендация: ",
+        { "type": "italic", "text": "«Мастерство визуализации данных»" },
+        " — отличный разбор того, как убирать визуальный мусор (chartjunk) и оставлять на графике только смысл.\n\n",
+        { "type": "blockquote", "text": "Прежде чем добавить на экран новый элемент, спросите, что можно убрать без потери ясности." },
+        "\n",
+        { "type": "hashtag", "text": "#книги" },
+        " ",
+        { "type": "hashtag", "text": "#дизайн" },
+        " ",
+        { "type": "hashtag", "text": "#граф" }
+      ]
+    },
+    {
+      "id": 5006,
+      "type": "message",
+      "date": "2026-11-16T08:50:44",
+      "date_unixtime": "1794819044",
+      "from": "Алексей",
+      "reply_to_message_id": 5005,
+      "text": [
+        "Похожая мысль у Эдварда Тафти про ",
+        { "type": "bold", "text": "data-ink ratio" },
+        " — максимум полезных данных на каплю чернил. Надо применить это к подписям узлов на графе!\n\n",
+        { "type": "hashtag", "text": "#дизайн" },
+        " ",
+        { "type": "hashtag", "text": "#типографика" }
+      ]
+    },
+    {
+      "id": 5007,
+      "type": "message",
+      "date": "2026-11-20T15:05:19",
+      "date_unixtime": "1795187119",
+      "from": "Алексей",
+      "text": [
+        "Отличное видео про алгоритмы force-directed графов и Barnes-Hut аппроксимацию\n",
+        { "type": "link", "text": "https://www.youtube.com/watch?v=barnes-hut-d3-force" },
+        "\n\nБлагодаря квадродереву сложность расчёта отталкивания падает с O(n²) до O(n log n).\n",
+        { "type": "hashtag", "text": "#видео" },
+        " ",
+        { "type": "hashtag", "text": "#граф" },
+        " ",
+        { "type": "hashtag", "text": "#производительность" }
+      ]
+    },
+    {
+      "id": 5008,
+      "type": "message",
+      "date": "2026-11-25T12:33:00",
+      "date_unixtime": "1795609980",
+      "from": "Алексей",
+      "photo": "photos/telegram-sketch.svg",
+      "text": [
+        "Набросок потока захвата идей в дороге: Telegram / Быстрая заметка → Входящие → Связи → Граф.\n\n",
+        { "type": "hashtag", "text": "#pkm" },
+        " ",
+        { "type": "hashtag", "text": "#система" }
+      ]
+    },
+    {
+      "id": 5009,
+      "type": "message",
+      "date": "2026-11-29T18:20:00",
+      "date_unixtime": "1795976400",
+      "from": "Алексей",
+      "reply_to_message_id": 5002,
+      "text": [
+        "Статья про полнотекстовый поиск и токенизацию кириллицы в SQLite:\n",
+        { "type": "link", "text": "https://www.sqlite.org/fts5.html" },
+        "\n\n",
+        { "type": "hashtag", "text": "#sqlite" },
+        " ",
+        { "type": "hashtag", "text": "#архитектура" }
+      ]
+    }
+  ]
+}

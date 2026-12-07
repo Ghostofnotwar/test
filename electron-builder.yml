@@ -1,0 +1,29 @@
+appId: io.kontur.pkm
+productName: Контур
+copyright: Локальное приложение для управления знаниями
+directories:
+  output: release
+files:
+  - dist/**/*
+  - server/**/*
+  - electron/**/*
+  - samples/**/*
+  - package.json
+  - node_modules/**/*
+mac:
+  category: public.app-category.productivity
+  target:
+    - dmg
+    - zip
+win:
+  target:
+    - nsis
+    - portable
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+linux:
+  category: Office
+  target:
+    - AppImage
+    - deb

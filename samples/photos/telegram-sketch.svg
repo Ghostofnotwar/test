@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" fill="none">
+  <rect width="600" height="180" rx="14" fill="#F8F6F1" stroke="#D8D2C5" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#6E7073" letter-spacing="0.06em">НАБРОСОК ИЗ TELEGRAM · ПОТОК ОБРАБОТКИ ИДЕЙ</text>
+  <rect x="28" y="64" width="114" height="66" rx="10" fill="#FFFFFF" stroke="#B85D43" stroke-width="1.8"/>
+  <text x="85" y="95" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Захват</text>
+  <text x="85" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#707377">2 секунды</text>
+  <path d="M146 97 H168" stroke="#8C8F94" stroke-width="1.8"/>
+  <polygon points="168,93 176,97 168,101" fill="#8C8F94"/>
+  <rect x="176" y="64" width="114" height="66" rx="10" fill="#FFFFFF" stroke="#B0852F" stroke-width="1.8"/>
+  <text x="233" y="95" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Входящие</text>
+  <text x="233" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#707377">сырые мысли</text>
+  <path d="M294 97 H316" stroke="#8C8F94" stroke-width="1.8"/>
+  <polygon points="316,93 324,97 316,101" fill="#8C8F94"/>
+  <rect x="324" y="64" width="114" height="66" rx="10" fill="#FFFFFF" stroke="#3B678C" stroke-width="1.8"/>
+  <text x="381" y="95" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Связи</text>
+  <text x="381" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#707377">[[wiki]] и #теги</text>
+  <path d="M442 97 H464" stroke="#8C8F94" stroke-width="1.8"/>
+  <polygon points="464,93 472,97 464,101" fill="#8C8F94"/>
+  <rect x="472" y="64" width="100" height="66" rx="10" fill="#2F6F5E"/>
+  <text x="522" y="95" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#F6F4EF">Граф</text>
+  <text x="522" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#DCE9E4">синтез идей</text>
+</svg>

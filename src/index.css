@@ -1,0 +1,512 @@
+@import 'tailwindcss';
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --bg-app: #f4f1ea;
+  --bg-sidebar: #eeebe2;
+  --bg-list: #f8f6f0;
+  --bg-editor: #fcfbf8;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #ebe6dc;
+  --bg-hover: #e5dfd3;
+  --border: #e1dcd0;
+  --border-strong: #ccc5b5;
+  --ink: #1e2226;
+  --ink-secondary: #51565b;
+  --ink-muted: #7f8489;
+  --accent: #2f6f5e;
+  --accent-hover: #24594b;
+  --accent-soft: rgba(47, 111, 94, 0.11);
+  --accent-border: rgba(47, 111, 94, 0.28);
+  --wiki-bg: rgba(47, 111, 94, 0.1);
+  --wiki-ink: #245e4f;
+  --tag-bg: rgba(59, 103, 140, 0.09);
+  --tag-ink: #2f5778;
+  --mark-bg: #f6e3a1;
+  --mark-ink: #1e2226;
+  --code-bg: #f0ece3;
+  --danger: #b5453a;
+  --danger-soft: rgba(181, 69, 58, 0.1);
+  --warn: #a97d28;
+  --warn-soft: rgba(169, 125, 40, 0.12);
+  --graph-bg: #f7f4ee;
+  --graph-dot: rgba(110, 105, 95, 0.16);
+  --shadow-sm: 0 1px 2px rgba(25, 22, 16, 0.05);
+  --shadow-md: 0 8px 24px rgba(25, 22, 16, 0.08), 0 1px 3px rgba(25, 22, 16, 0.05);
+  --shadow-lg: 0 20px 48px rgba(20, 18, 13, 0.14), 0 2px 8px rgba(20, 18, 13, 0.06);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-app: #111316;
+  --bg-sidebar: #15181c;
+  --bg-list: #181c20;
+  --bg-editor: #1b1f24;
+  --bg-elevated: #22272d;
+  --bg-subtle: #252b32;
+  --bg-hover: #2c333b;
+  --border: #2c3239;
+  --border-strong: #3d454f;
+  --ink: #e8e4da;
+  --ink-secondary: #a8abb0;
+  --ink-muted: #767b82;
+  --accent: #5ab097;
+  --accent-hover: #70c4ab;
+  --accent-soft: rgba(90, 176, 151, 0.14);
+  --accent-border: rgba(90, 176, 151, 0.34);
+  --wiki-bg: rgba(90, 176, 151, 0.15);
+  --wiki-ink: #7ed0b7;
+  --tag-bg: rgba(107, 161, 204, 0.14);
+  --tag-ink: #8bbce3;
+  --mark-bg: rgba(219, 175, 86, 0.28);
+  --mark-ink: #f7eed6;
+  --code-bg: #14171b;
+  --danger: #e06c60;
+  --danger-soft: rgba(224, 108, 96, 0.14);
+  --warn: #dbaf56;
+  --warn-soft: rgba(219, 175, 86, 0.15);
+  --graph-bg: #13161a;
+  --graph-dot: rgba(180, 188, 198, 0.1);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.38), 0 1px 3px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.52), 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--bg-app);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  * {
+    box-sizing: border-box;
+    border-color: var(--border);
+  }
+}
+
+.font-serif-editorial {
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Calm custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--ink-muted) 28%, transparent);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--ink-muted) 48%, transparent);
+}
+
+/* Search highlight snippets */
+.kontur-snippet mark {
+  background-color: var(--mark-bg);
+  color: var(--mark-ink);
+  border-radius: 3px;
+  padding: 0 2px;
+  font-weight: 500;
+}
+
+/* CodeMirror 6 calm archival styling */
+.kontur-cm-host {
+  height: 100%;
+  width: 100%;
+}
+
+.kontur-cm-host .cm-editor {
+  height: 100%;
+  background: transparent;
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 15px;
+  line-height: 1.72;
+  outline: none !important;
+}
+
+.kontur-cm-host .cm-focused {
+  outline: none !important;
+}
+
+.kontur-cm-host .cm-scroller {
+  overflow: auto;
+  font-family: inherit;
+  padding: 4px 0 88px 0;
+}
+
+.kontur-cm-host .cm-content {
+  padding: 0;
+  caret-color: var(--accent);
+}
+
+.kontur-cm-host .cm-line {
+  padding: 0 2px;
+}
+
+.kontur-cm-host .cm-activeLine {
+  background-color: color-mix(in srgb, var(--accent) 4%, transparent);
+  border-radius: 4px;
+}
+
+.kontur-cm-host .cm-selectionBackground,
+.kontur-cm-host .cm-content ::selection {
+  background-color: color-mix(in srgb, var(--accent) 20%, transparent) !important;
+}
+
+.kontur-cm-host .cm-cursor {
+  border-left-color: var(--accent);
+  border-left-width: 2px;
+}
+
+.kontur-cm-host .cm-placeholder {
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+.cm-wiki-link {
+  color: var(--wiki-ink);
+  background: var(--wiki-bg);
+  border-radius: 5px;
+  padding: 1px 4px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.cm-wiki-link:hover {
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cm-wiki-bracket {
+  color: color-mix(in srgb, var(--wiki-ink) 50%, transparent);
+  font-weight: 400;
+}
+
+.cm-inline-tag {
+  color: var(--tag-ink);
+  background: var(--tag-bg);
+  border-radius: 5px;
+  padding: 0.5px 5px;
+  font-size: 0.92em;
+  font-weight: 500;
+}
+
+.cm-tooltip.cm-tooltip-autocomplete {
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--border-strong) !important;
+  border-radius: 10px !important;
+  box-shadow: var(--shadow-md) !important;
+  padding: 4px !important;
+  font-family: 'Inter', sans-serif !important;
+  overflow: hidden;
+}
+
+.cm-tooltip-autocomplete ul {
+  max-height: 240px !important;
+}
+
+.cm-tooltip-autocomplete ul li {
+  padding: 6px 10px !important;
+  border-radius: 6px !important;
+  color: var(--ink) !important;
+  font-size: 13px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+}
+
+.cm-tooltip-autocomplete ul li[aria-selected] {
+  background: var(--accent-soft) !important;
+  color: var(--accent) !important;
+  font-weight: 500;
+}
+
+.cm-completionDetail {
+  font-size: 11px !important;
+  color: var(--ink-muted) !important;
+  font-style: normal !important;
+  margin-left: auto !important;
+}
+
+/* Rendered Markdown prose typography */
+.kontur-prose {
+  color: var(--ink);
+  font-size: 15.25px;
+  line-height: 1.74;
+  word-wrap: break-word;
+}
+
+.kontur-prose h1,
+.kontur-prose h2,
+.kontur-prose h3,
+.kontur-prose h4 {
+  font-family: 'Lora', Georgia, serif;
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  margin-top: 1.45em;
+  margin-bottom: 0.55em;
+}
+
+.kontur-prose h1:first-child,
+.kontur-prose h2:first-child,
+.kontur-prose h3:first-child {
+  margin-top: 0.2em;
+}
+
+.kontur-prose h1 {
+  font-size: 1.6em;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.28em;
+}
+.kontur-prose h2 {
+  font-size: 1.32em;
+}
+.kontur-prose h3 {
+  font-size: 1.12em;
+}
+
+.kontur-prose p {
+  margin: 0.72em 0;
+}
+
+.kontur-prose strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.kontur-prose em {
+  font-style: italic;
+}
+
+.kontur-prose ul,
+.kontur-prose ol {
+  margin: 0.7em 0;
+  padding-left: 1.5em;
+}
+
+.kontur-prose ul {
+  list-style-type: disc;
+}
+
+.kontur-prose ol {
+  list-style-type: decimal;
+}
+
+.kontur-prose li {
+  margin: 0.32em 0;
+}
+
+.kontur-prose ul.contains-task-list {
+  list-style: none;
+  padding-left: 0.1em;
+}
+
+.kontur-prose li.task-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.kontur-prose li.task-list-item input[type='checkbox'] {
+  margin-top: 0.36rem;
+  width: 15px;
+  height: 15px;
+  accent-color: var(--accent);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.kontur-prose blockquote {
+  margin: 1em 0;
+  padding: 0.55em 1.05em;
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 5%, var(--bg-subtle));
+  border-radius: 0 8px 8px 0;
+  color: var(--ink-secondary);
+  font-family: 'Lora', Georgia, serif;
+}
+
+.kontur-prose blockquote p {
+  margin: 0.25em 0;
+}
+
+.kontur-prose code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.855em;
+  background: var(--code-bg);
+  padding: 0.14em 0.38em;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+}
+
+.kontur-prose pre {
+  margin: 1em 0;
+  padding: 0.95em 1.15em;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow-x: auto;
+  line-height: 1.56;
+}
+
+.kontur-prose pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 0.84em;
+}
+
+.kontur-prose hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.6em 0;
+}
+
+.kontur-prose a:not(.kontur-wikilink):not(.kontur-taglink) {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-border);
+  text-underline-offset: 2px;
+  transition: text-decoration-color 120ms ease;
+}
+
+.kontur-prose a:not(.kontur-wikilink):not(.kontur-taglink):hover {
+  text-decoration-color: var(--accent);
+}
+
+.kontur-prose a.kontur-wikilink {
+  display: inline;
+  color: var(--wiki-ink);
+  background: var(--wiki-bg);
+  border-radius: 5px;
+  padding: 1px 6px;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: all 120ms ease;
+}
+
+.kontur-prose a.kontur-wikilink:hover {
+  border-color: var(--accent-border);
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+.kontur-prose a.kontur-wikilink[data-unresolved='true'] {
+  border-bottom: 1px dashed var(--wiki-ink);
+  opacity: 0.82;
+}
+
+.kontur-prose a.kontur-taglink {
+  display: inline;
+  color: var(--tag-ink);
+  background: var(--tag-bg);
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 0.86em;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.kontur-prose a.kontur-taglink:hover {
+  filter: brightness(0.94);
+}
+
+.kontur-prose img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin: 1em 0;
+  display: block;
+  box-shadow: var(--shadow-sm);
+}
+
+.kontur-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 0.92em;
+}
+
+.kontur-prose th,
+.kontur-prose td {
+  border: 1px solid var(--border);
+  padding: 0.5em 0.75em;
+  text-align: left;
+}
+
+.kontur-prose th {
+  background: var(--bg-subtle);
+  font-weight: 600;
+}
+
+/* Subtle range input styling for Graph physics drawer */
+input[type='range'].kontur-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--border-strong);
+  outline: none;
+}
+
+input[type='range'].kontur-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--accent);
+  border: 2px solid var(--bg-elevated);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+input[type='range'].kontur-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--accent);
+  border: 2px solid var(--bg-elevated);
+  cursor: pointer;
+}
+
+.kontur-kbd {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  padding: 1.5px 5px;
+  border-radius: 5px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--ink-muted);
+  line-height: 1.25;
+}
